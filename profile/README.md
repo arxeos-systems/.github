@@ -39,4 +39,5 @@ AMN Sentinel is currently free for everyone. Please read the install guide on th
 
 - Website: https://arxeos.pages.dev/
 - Email: arxeos.systems@proton.me
+- WhatsApp Channel: https://whatsapp.com/channel/0029VbEDvxJ2kNFsV8okV02p
 - Founder: [@abdullahaljubair001](https://github.com/abdullahaljubair001)
