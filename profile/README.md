@@ -1,43 +1,45 @@
+<div align="center">
+
 # ARXEOS
 
-**Privacy-first software studio.**
+**Privacy-first Android security software.**
 
-We build on-device security software and local-first tools — software that gives people control over their own devices and data, without sending their private life to the cloud.
+Makers of **ARXVEIL** and **AMN Sentinel** — protection that runs on your device, not on someone else's server.
+
+[Website](https://arxeos.pages.dev/) · [ARXVEIL](https://arxveil.web.app/) · [AMN Sentinel](https://amnsentinel.web.app/) · [WhatsApp Channel](https://whatsapp.com/channel/0029VbEDvxJ2kNFsV8okV02p)
+
+</div>
+
+---
 
 ## Products
 
-### ARXVEIL
+### ARXVEIL — Ad, tracker & scam-call guard for Android
 
-Ad, tracker and scam-call guard for Android. ARXVEIL filters ads and trackers at the network level, inspects APKs offline with APK X-Ray before you install them, and alerts you during a call when someone tries to get you to share your screen remotely.
+Blocks network ads and trackers on-device, inspects APK files offline before you install them, and warns you during a live call if a remote-screen app is opened — the exact moment screen-share scams use to take control of a phone.
 
-- Official site: https://arxveil.web.app/
-- Download: https://arxveil.web.app/download/
-- Repository: https://github.com/abdullahaljubair001/ARXVEIL-Distribution
-- Support: arxveil@outlook.com
+- **97%** (126/130, adblock.turtlecute.org) and **96%** (129/135, d3ward) in published blocking tests
+- VirusTotal **0/58** for the current release, with SHA-256 published for verification
+- Android 8.0+ · Free right now · [Download](https://arxveil.web.app/download/) · [Releases](https://github.com/arxeos-systems/ARXVEIL-Distribution/releases)
 
-Please read the install guide on the official site before installing.
+### AMN Sentinel — On-device AI protection for families
 
-### AMN Sentinel
+On-device AI that blocks objectionable web and offline content, with Master PIN, encrypted parental control and adult self-control. Monitoring is disclosed plainly in the app and on the website — no hidden tracking.
 
-Android protection powered by 100% on-device AI. AMN Sentinel blocks objectionable web content and offline images/videos, lets parents block non-study apps or set timers, see which app their child is using, and track location via satellite — without uploading family photos to the cloud.
+- Standard and Advanced Titanium editions
+- Android 8.0+ · Free right now · [Download](https://amnsentinel.web.app/download) · [Releases](https://github.com/arxeos-systems/AMN-Distribution/releases)
 
-- Official site: https://amnsentinel.web.app/
-- Download: https://amnsentinel.web.app/download
-- Releases: https://github.com/abdullahaljubair001/AMN-Distribution
-- Support: amnsentinel@outlook.com
-
-AMN Sentinel is currently free for everyone. Please read the install guide on the official site before installing.
+---
 
 ## How we build
 
-- **Zero-knowledge design** — your data stays yours
-- **On-device first** — detection and decisions happen on your device
-- **Edge systems** — fast, hardened, and minimal by design
-- **Signed delivery** — verify what you install before you run it
+- **On-device first.** Filtering and inspection are designed to run on the phone. Where a network path exists — your chosen DNS resolver, or Guardian's optional online mode — it is named plainly in the privacy policy.
+- **Honest limits.** We publish what our software cannot do, next to what it can. A manual APK inspection is not a guarantee of safety, and we say so.
+- **Signed, verifiable delivery.** Every release ships with its SHA-256 hash and signing certificate so anyone can confirm what they install.
+- **Closed source, stated plainly.** Our apps are closed-source; distribution repositories here carry official releases and proof, not source code.
 
 ## Contact
 
 - Website: https://arxeos.pages.dev/
 - Email: arxeos.systems@proton.me
-- WhatsApp Channel: https://whatsapp.com/channel/0029VbEDvxJ2kNFsV8okV02p
-- Founder: [@abdullahaljubair001](https://github.com/abdullahaljubair001)
+- Founder: Abdullah Al Jubair, Founder & Principal System Architect of ARXEOS ([@abdullahaljubair001](https://github.com/abdullahaljubair001))
