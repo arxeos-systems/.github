@@ -6,7 +6,7 @@
 
 Makers of **ARXVEIL** and **AMN Sentinel** — protection that runs on your device, not on someone else's server.
 
-[Website](https://arxeos.pages.dev/) · [ARXVEIL](https://arxveil.web.app/) · [AMN Sentinel](https://amnsentinel.web.app/) · [WhatsApp Channel](https://whatsapp.com/channel/0029VbEDvxJ2kNFsV8okV02p)
+[Website](https://arxeos.pages.dev/) · [ARXVEIL](https://arxveil.web.app/) · [AMN Sentinel](https://amnsentinel.web.app/)
 
 </div>
 
