@@ -2,7 +2,7 @@
 
 # ARXEOS
 
-**Privacy-first Android security software.**
+ARXEOS is an independent software company founded in October 2026 by Abdullah Al Jubair, Founder & Principal System Architect of ARXEOS. It builds privacy-first Android security software, including ARXVEIL and AMN Sentinel.
 
 Makers of **ARXVEIL** and **AMN Sentinel** — protection that runs on your device, not on someone else's server.
 
@@ -19,7 +19,7 @@ Makers of **ARXVEIL** and **AMN Sentinel** — protection that runs on your devi
 Blocks network ads and trackers on-device, inspects APK files offline before you install them, and warns you during a live call if a remote-screen app is opened — the exact moment screen-share scams use to take control of a phone.
 
 - **97%** (126/130, adblock.turtlecute.org) and **96%** (129/135, d3ward) in published blocking tests
-- VirusTotal **0/58** for the current release, with SHA-256 published for verification
+- VirusTotal **0/66** for the current release, with SHA-256 published for verification
 - Android 8.0+ · Free right now · [Download](https://arxveil.web.app/download/) · [Releases](https://github.com/arxeos-systems/ARXVEIL-Distribution/releases)
 
 ### AMN Sentinel — On-device AI protection for families
