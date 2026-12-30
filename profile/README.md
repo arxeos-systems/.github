@@ -42,4 +42,4 @@ On-device AI that blocks objectionable web and offline content, with Master PIN,
 
 - Website: https://arxeos.pages.dev/
 - Email: arxeos.systems@proton.me
-- Founder: Abdullah Al Jubair, Founder & Principal System Architect of ARXEOS ([@abdullahaljubair001](https://github.com/abdullahaljubair001))
+- Founder: Abdullah Al Jubair, Founder & Principal System Architect of ARXEOS ([@theabdullahaljubair](https://github.com/theabdullahaljubair))
